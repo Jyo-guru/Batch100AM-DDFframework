@@ -1,0 +1,34 @@
+url = http://127.0.0.1/orangehrm-2.5.0.2/login.php
+UN = selenium
+PWD = framework
+xun = //input[@type='text']
+xpwd = //input[@type='password']
+xsub = //input[@type='Submit']
+xpim = //span[text()='PIM']
+xae = //span[text()='Add Employee']
+xframe = //iframe[@id='rightMenu']
+xcode = //input[@id='txtEmployeeId']
+xln = //input[@id='txtEmpLastName']
+xfn = //input[@id='txtEmpFirstName']
+xmn = //input[@id='txtEmpMiddleName']
+xnn = //input[@id='txtEmpNickName']
+xcf = //input[@id='photofile']
+xsave = //input[@id='btnEdit']
+xback = //input[@value='Back']
+xedit = //input[@id='btnEditPers']
+xeln = //input[@id='txtEmpLastName']
+xsave2 = //input[@id='btnEditPers']
+Y = Young
+xn= //a[@href='./CentralController.php?menu_no_top=hr&id=0141&capturemode=updatemode&reqcode=EMP&currentPage=1']
+xr= //a[@href='./CentralController.php?menu_no_top=hr&id=0142&capturemode=updatemode&reqcode=EMP&currentPage=1']
+xs= //a[@href='./CentralController.php?menu_no_top=hr&id=0143&capturemode=updatemode&reqcode=EMP&currentPage=1']
+xt=
+xsi=
+xemp = //input[@value='0144']
+xdelete = //input[@value='Delete']
+xemp1 = //input[@value='0144']
+xclick = //a[contains(text(),'TilakVarma')]/parent::td/preceding-sibling::td/input
+xall = //input[@id='allCheck']
+xtilak = //a[contains(text(),'TilakVarma')]//preceding::td[2]//input
+C = cricketer
+xjs = 
