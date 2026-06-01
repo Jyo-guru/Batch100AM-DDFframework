@@ -80,11 +80,11 @@ public class Scripting extends ReusedMethods {
 			 FileInputStream fis = new FileInputStream("C:\\Users\\dell\\eclipse-workspace\\Batch10AM_OrangeHrm\\src\\data\\java\\DataPack\\OrangeHrm.xlsx");
 			XSSFWorkbook wb =  new XSSFWorkbook(fis);
 			XSSFSheet sht = wb.getSheet("Employee Data");
-			int eid = (int)sht.getRow(1).getCell(0).getNumericCellValue();
-			String eln = sht.getRow(1).getCell(1).getStringCellValue();
-			String efn = sht.getRow(1).getCell(2).getStringCellValue();
-			String emn = sht.getRow(1).getCell(3).getStringCellValue();
-			String enn = sht.getRow(1).getCell(4).getStringCellValue();
+			int eid = (int)sht.getRow(5).getCell(0).getNumericCellValue();
+			String eln = sht.getRow(5).getCell(1).getStringCellValue();
+			String efn = sht.getRow(5).getCell(2).getStringCellValue();
+			String emn = sht.getRow(5).getCell(3).getStringCellValue();
+			String enn = sht.getRow(5).getCell(4).getStringCellValue();
 			time(2);
 			Actions A = new Actions(driver);
 			A.moveToElement(xp("xpim")).perform();
@@ -194,7 +194,7 @@ public class Scripting extends ReusedMethods {
 					
 				}
 				
-				//edit multi employees employee
+				//edit one employees employee
 				public void editone() throws IOException, InterruptedException, AWTException
 				{
 					 FileInputStream fis = new FileInputStream("C:\\Users\\dell\\eclipse-workspace\\Batch10AM_OrangeHrm\\src\\data\\java\\DataPack\\OrangeHrm.xlsx");

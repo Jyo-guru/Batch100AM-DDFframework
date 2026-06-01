@@ -16,9 +16,9 @@ public class ExecuteTestcases extends BaseClass {
 		 S.LoginPage();
 		 //S.oneemployee();
 		 //S.oneexcel();
-		 //S.addmulemps();
+		 S.addmulemps();
 		 //S.editone();
-		 S.editmultiple();
+		 //S.editmultiple();
 		 //S.deleteone();
 		 //S.deletemulti();
 	  }
